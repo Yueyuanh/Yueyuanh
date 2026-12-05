@@ -1,11 +1,11 @@
-### Hi there 👋
+### Hi there, I'm Yue Yuanhao 👋
 
-##### I'm Yue Yuanhao,a student from Shenyang Aerospace University.
+I'm a student at **HKUST(GZ)**, passionate about robotics and embodied intelligence.
 
-- 🔭 I’m currently working on: Robotics、Reinforcement Learning、Embedded Development
-- 🤖 I’m currently learning：Train my robot through Reinforcement Learning and Optimal Control！
-- 🤓 I learned/worked for: SAU-TUP Robotics Lab
-- 🦿 I’m looking for help with：Innovative research on Reinforcement Learning in robots
-- 🚲 Fun fact: I'm just a newbie, please give me some advice
-- 📫 How to reach me: You may contact me through:Email:yueyuanhaoo@gmail.com、QQ:3117144922
+- 🔭 **Research Focus:** Character-driven Embodied Intelligence
+- ⚡ **Current Project:** Pikachu — Bringing animated characters to life through robotics.
+- 🤖 **Research Interests:** Robot Learning, Reinforcement Learning, Motion Generation, and Whole-body Control.
+- 🌱 **Exploring:** Character animation, physics-based motion imitation, and human-robot interaction.
+- 🎯 **Vision:** Building robots that not only move, but also express, interact, and connect.
+- 📫 **Contact:** yueyuanhaoo@gmail.com 3117144922@qq.com
 
